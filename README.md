@@ -11,9 +11,13 @@
 <br/>
 
 <!-- COMPACT METADATA PILLS -->
-[![GitHub](https://img.shields.io/badge/GitHub-@gianisman-18181B?style=flat-square&logo=github&logoColor=FAFAFA)](https://github.com/gianisman)
-[![Focus](https://img.shields.io/badge/Focus-Web_%7C_Minecraft_%7C_SA:MP-18181B?style=flat-square&logo=terminal&logoColor=FAFAFA)](#)
-[![Views](https://komarev.com/ghpvc/?username=gianisman&color=27272A&style=flat-square&label=Profile+Views)](https://github.com/gianisman)
+<p align="center">
+  <a href="https://github.com/gianisman">
+    <img src="https://img.shields.io/badge/GitHub-@gianisman-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Web_%7C_Minecraft_%7C_SA:MP-18181B?style=for-the-badge&logo=terminal&logoColor=FAFAFA" alt="Focus" />
+  <img src="https://komarev.com/ghpvc/?username=gianisman&color=27272A&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+</p>
 
 </div>
 
