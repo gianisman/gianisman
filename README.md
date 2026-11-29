@@ -27,7 +27,7 @@
     <td width="55%" valign="top">
       <h4>About Me</h4>
       <p>
-        Developer yang suka mengeksplorasi berbagai bahasa dan teknologi—mulai dari membangun aplikasi web modern, mengembangkan plugin server <b>Minecraft</b> berbasis Java, hingga <i>game scripting</i> untuk <b>GTA SA:MP</b> dan <b>Lua</b>. Tidak terpaku pada satu jalur saja: senang mengutak-atik sistem baru, merapikan arsitektur kode, dan mengubah ide liar maupun kebutuhan teknis menjadi sesuatu yang berjalan.
+        Developer yang suka mengeksplorasi berbagai bahasa dan teknologi—mulai dari membangun aplikasi web modern, mengembangkan plugin server <b>Minecraft</b> berbasis Java, hingga <i>game scripting</i> untuk <b>GTA SA:MP</b> dan <b>Lua</b>.
       </p>
       <table>
         <tr>
