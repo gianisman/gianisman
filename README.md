@@ -80,7 +80,7 @@
   </tr>
   <tr>
     <td colspan="4" align="center" valign="middle">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=1" width="910" height="1" alt="" /><br/>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=1" width="9303" height="1" alt="" /><br/>
       <b>Server Engines, Scripting & Local Environments</b><br/><br/>
       <img src="https://img.shields.io/badge/Minecraft_JAR-Paper_%7C_Forge_%7C_Velocity-18181B?style=for-the-badge&logo=minecraft&logoColor=FAFAFA" alt="Minecraft Server" />
       <img src="https://img.shields.io/badge/PAWNO-GTA_SA:MP_Scripting-18181B?style=for-the-badge&logo=gnubash&logoColor=FAFAFA" alt="PAWNO SA:MP" />
@@ -99,15 +99,15 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img width="445" src="https://github-stats-extended.vercel.app/api?username=gianisman&show_icons=true&hide_border=true&bg_color=09090B&title_color=FAFAFA&text_color=A1A1AA&icon_color=FAFAFA" alt="GitHub Stats" />
+      <img width="555" src="https://github-stats-extended.vercel.app/api?username=gianisman&show_icons=true&hide_border=true&bg_color=09090B&title_color=FAFAFA&text_color=A1A1AA&icon_color=FAFAFA" alt="GitHub Stats" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img width="445" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gianisman&layout=compact&hide_border=true&bg_color=09090B&title_color=FAFAFA&text_color=A1A1AA&icon_color=FAFAFA" alt="Top Languages" />
+      <img width="555" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gianisman&layout=compact&hide_border=true&bg_color=09090B&title_color=FAFAFA&text_color=A1A1AA&icon_color=FAFAFA" alt="Top Languages" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center" valign="middle">
-      <img width="910" src="https://streak-stats.demolab.com/?user=gianisman&hide_border=true&background=09090B&stroke=27272A&ring=FAFAFA&fire=FAFAFA&currStreakLabel=FAFAFA&sideNums=FAFAFA&currStreakNum=FAFAFA&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
+      <img width="955" src="https://streak-stats.demolab.com/?user=gianisman&hide_border=true&background=09090B&stroke=27272A&ring=FAFAFA&fire=FAFAFA&currStreakLabel=FAFAFA&sideNums=FAFAFA&currStreakNum=FAFAFA&sideLabels=A1A1AA&dates=71717A" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
@@ -126,10 +126,10 @@ Terbuka untuk diskusi proyek web, pengembangan plugin server Minecraft, maupun *
   <img src="https://img.shields.io/badge/Explore_Repositories-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="Explore Repositories" />
 </a>
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:09090B&height=90&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FAFAFA,50:E4E4E7,100:FAFAFA&height=90&section=footer" width="100%" alt="Footer" />
 
-<sub>© 2026 ArgiiYure (@gianisman) • Built with precision.</sub>
+<sub>© 2026 ArgiiYure (@gianisman)</sub>
 
 </div>
