@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- MODERN HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:09090B&height=180&section=header&text=ARGIIYURE&fontSize=42&fontColor=FAFAFA&fontAlignY=38&desc=Full%20Stack%20Web%20-%20Minecraft%20Plugin%20-%20Game%20Scripting&descAlignY=62&descColor=A1A1AA" width="100%" alt="ArgiiYure Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:09090B&height=180&section=header&text=ARGIIYURE&fontSize=42&fontColor=FAFAFA&fontAlignY=38&desc=Full%20Stack%20Web%20-%20Developer%20Server%20-%20Game%20Scripting&descAlignY=62&descColor=A1A1AA" width="100%" alt="ArgiiYure Header" />
 
 <!-- TYPING SUBTITLE -->
 <a href="https://git.io/typing-svg">
@@ -48,9 +48,9 @@
       </table>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXN3cW1qZ3F4Z2N5ZzN6d3Z4Z3Z4Z3Z4Z3Z4Z3Z4Z3Z4Z3Z4/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding GIF" />
+      <img src="https://i.pinimg.com/736x/75/f7/9d/75f79d0e99eb580a151a0ee5db7969e6.jpg" width="100%" alt="Coding GIF" />
       <br/>
-      <sub><code>// web, plugins & scripting</code></sub>
+      <sub><code>// bini gw btw yg phrolova :D </code></sub>
     </td>
   </tr>
 </table>
