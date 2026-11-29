@@ -84,7 +84,7 @@
   </tr>
   <tr>
     <td colspan="4" align="center" valign="middle">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=1" width="9303" height="1" alt="" /><br/>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=1" width="990" height="1" alt="" /><br/>
       <b>Server Engines, Scripting & Local Environments</b><br/><br/>
       <img src="https://img.shields.io/badge/Minecraft_JAR-Paper_%7C_Forge_%7C_Velocity-18181B?style=for-the-badge&logo=minecraft&logoColor=FAFAFA" alt="Minecraft Server" />
       <img src="https://img.shields.io/badge/PAWNO-GTA_SA:MP_Scripting-18181B?style=for-the-badge&logo=gnubash&logoColor=FAFAFA" alt="PAWNO SA:MP" />
