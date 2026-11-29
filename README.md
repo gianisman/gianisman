@@ -48,7 +48,7 @@
         </tr>
       </table>
     </td>
-    <td width="36%" align="center" valign="middle">
+    <td width="75%" align="center" valign="middle">
       <img src="https://i.pinimg.com/736x/36/98/ce/3698cecf09b0c9111171644742aa138c.jpg" width="100%" alt="Coding GIF" />
       <br/>
       <sub><code>// heletine my mine gw jir :D </code></sub>
