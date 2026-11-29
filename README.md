@@ -32,7 +32,7 @@
       <table>
         <tr>
           <td><b>▹ Web Stack</b></td>
-          <td><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PHP</code> <code>Node.js</code> <code>React.js</code> <code>Laravel</code> <code>Bootstrap</code></td>
+          <td><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PHP</code> <code>Node.js</code> <code>React.js</code></td>
         </tr>
         <tr>
           <td><b>▹ Minecraft &amp; Server</b></td>
