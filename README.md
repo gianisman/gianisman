@@ -1,16 +1,13 @@
 <div align="center">
 
-<!-- MODERN HERO BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:09090B&height=180&section=header&text=ARGIIYURE&fontSize=42&fontColor=FAFAFA&fontAlignY=38&desc=Full%20Stack%20Web%20-%20Developer%20Server%20-%20Game%20Scripting&descAlignY=62&descColor=A1A1AA" width="100%" alt="ArgiiYure Header" />
 
-<!-- TYPING SUBTITLE -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=E4E4E7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Argii+%E2%80%94+Crafting+Clean+Web+%26+Game+Systems;Full+Stack+Dev+%7C+React.js+%26+Laravel+Enthusiast;Building+Java+Plugins+(Paper%2C+Forge%2C+Velocity)+%26+SA%3AMP+Scripts" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- COMPACT METADATA PILLS -->
 <p align="center">
   <a href="https://github.com/gianisman">
     <img src="https://img.shields.io/badge/GitHub-@gianisman-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" />
