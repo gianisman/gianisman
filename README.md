@@ -24,7 +24,7 @@
 
 <table width="100%">
   <tr>
-    <td width="64%" valign="top">
+    <td width="55%" valign="top">
       <h4>About Me</h4>
       <p>
         Developer yang suka mengeksplorasi berbagai bahasa dan teknologi—mulai dari membangun aplikasi web modern, mengembangkan plugin server <b>Minecraft</b> berbasis Java, hingga <i>game scripting</i> untuk <b>GTA SA:MP</b> dan <b>Lua</b>. Tidak terpaku pada satu jalur saja: senang mengutak-atik sistem baru, merapikan arsitektur kode, dan mengubah ide liar maupun kebutuhan teknis menjadi sesuatu yang berjalan.
@@ -48,8 +48,8 @@
         </tr>
       </table>
     </td>
-    <td width="75%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/736x/36/98/ce/3698cecf09b0c9111171644742aa138c.jpg" width="100%" alt="Coding GIF" />
+    <td width="45%" align="center" valign="middle">
+      <img src="https://i.pinimg.com/736x/36/98/ce/3698cecf09b0c9111171644742aa138c.jpg" width="400" alt="Coding GIF" />
       <br/>
       <sub><code>// heletine my mine gw jir :D </code></sub>
     </td>
