@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:09090B&height=180&section=header&text=ARGIIYURE&fontSize=42&fontColor=FAFAFA&fontAlignY=38&desc=Full%20Stack%20Web%20-%20Developer%20Server%20-%20Game%20Scripting&descAlignY=62&descColor=A1A1AA" width="100%" alt="ArgiiYure Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:18181B,100:09090B&height=180&section=header&text=ARGIIYURE&fontSize=42&fontColor=FAFAFA&fontAlignY=38&desc=Code%20Explorer%20%7C%20Web%2C%20Server%20%7C%20Game%20Dev&descAlignY=62&descColor=A1A1AA" width="100%" alt="ArgiiYure Header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=E4E4E7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Argii+%E2%80%94+Crafting+Clean+Web+%26+Game+Systems;Full+Stack+Dev+%7C+React.js+%26+Laravel+Enthusiast;Building+Java+Plugins+(Paper%2C+Forge%2C+Velocity)+%26+SA%3AMP+Scripts" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=E4E4E7&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Argii+%E2%80%94+Exploring+Any+Code+That+Sparks+Curiosity;Full+Stack+Web+(React.js+%26+Laravel)+%7C+Java+Minecraft+Plugins;PAWNO+(SA%3AMP)+%26+Lua+Scripting+%7C+Open+to+Any+Tech+Stack" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -12,7 +12,7 @@
   <a href="https://github.com/gianisman">
     <img src="https://img.shields.io/badge/GitHub-@gianisman-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Web_%7C_Minecraft_%7C_SA:MP-18181B?style=for-the-badge&logo=terminal&logoColor=FAFAFA" alt="Focus" />
+  <img src="https://img.shields.io/badge/Mindset-Multi--Stack_%26_Exploratory-18181B?style=for-the-badge&logo=terminal&logoColor=FAFAFA" alt="Mindset" />
   <img src="https://komarev.com/ghpvc/?username=gianisman&color=27272A&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
 
@@ -27,24 +27,24 @@
     <td width="64%" valign="top">
       <h4>About Me</h4>
       <p>
-        Developer yang berfokus membangun aplikasi web modern, pengembangan plugin server <b>Minecraft</b> berbasis Java, serta <i>game scripting</i> untuk <b>GTA SA:MP</b>. Senang merancang arsitektur kode yang rapi, mengoptimalkan performa server, dan mengubah ide menjadi sistem yang solid.
+        Developer yang suka mengeksplorasi berbagai bahasa dan teknologi—mulai dari membangun aplikasi web modern, mengembangkan plugin server <b>Minecraft</b> berbasis Java, hingga <i>game scripting</i> untuk <b>GTA SA:MP</b> dan <b>Lua</b>. Tidak terpaku pada satu jalur saja: senang mengutak-atik sistem baru, merapikan arsitektur kode, dan mengubah ide liar maupun kebutuhan teknis menjadi sesuatu yang berjalan.
       </p>
       <table>
         <tr>
           <td><b>▹ Web Stack</b></td>
-          <td><code>JavaScript</code> <code>PHP</code> <code>React.js</code> <code>Laravel</code></td>
+          <td><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PHP</code> <code>Node.js</code> <code>React.js</code> <code>Laravel</code> <code>Bootstrap</code></td>
         </tr>
         <tr>
-          <td><b>▹ Minecraft Dev</b></td>
-          <td><code>Java (JAR)</code> <code>Paper</code> <code>Forge</code> <code>Velocity</code></td>
+          <td><b>▹ Minecraft &amp; Server</b></td>
+          <td><code>Java (JAR)</code> <code>Paper</code> <code>Forge</code> <code>Velocity</code> <code>Gradle</code> <code>Maven</code></td>
         </tr>
         <tr>
-          <td><b>▹ Game Scripting</b></td>
+          <td><b>▹ Game &amp; Logic Scripting</b></td>
           <td><code>PAWNO (GTA SA:MP)</code> <code>Lua</code></td>
         </tr>
         <tr>
-          <td><b>▹ Databases</b></td>
-          <td><code>MySQL</code> <code>MongoDB</code></td>
+          <td><b>▹ Databases &amp; Env</b></td>
+          <td><code>MySQL</code> <code>MongoDB</code> <code>Laragon</code> <code>XAMPP</code> <code>Git</code></td>
         </tr>
       </table>
     </td>
@@ -67,22 +67,22 @@
       <img src="https://skillicons.dev/icons?i=html,css,js,php,java,lua&perline=3&theme=dark" width="180" alt="Languages" /><br/><br/>
     </td>
     <td width="25%" align="center" valign="middle">
-      <b>Web & Runtime</b><br/><br/>
+      <b>Web &amp; Runtime</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=react,laravel,nodejs,bootstrap&perline=2&theme=dark" width="120" alt="Frameworks" /><br/><br/>
     </td>
     <td width="25%" align="center" valign="middle">
-      <b>Minecraft & Game Dev</b><br/><br/>
+      <b>Minecraft &amp; Game Dev</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=java,gradle,maven,eclipse&perline=2&theme=dark" width="120" alt="Minecraft & Game Dev" /><br/><br/>
     </td>
     <td width="25%" align="center" valign="middle">
-      <b>Databases & Tools</b><br/><br/>
+      <b>Databases &amp; Tools</b><br/><br/>
       <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,postman&perline=3&theme=dark" width="180" alt="Tools" /><br/><br/>
     </td>
   </tr>
   <tr>
     <td colspan="4" align="center" valign="middle">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=00000000&height=1" width="990" height="1" alt="" /><br/>
-      <b>Server Engines, Scripting & Local Environments</b><br/><br/>
+      <b>Server Engines, Scripting &amp; Local Environments</b><br/><br/>
       <img src="https://img.shields.io/badge/Minecraft_JAR-Paper_%7C_Forge_%7C_Velocity-18181B?style=for-the-badge&logo=minecraft&logoColor=FAFAFA" alt="Minecraft Server" />
       <img src="https://img.shields.io/badge/PAWNO-GTA_SA:MP_Scripting-18181B?style=for-the-badge&logo=gnubash&logoColor=FAFAFA" alt="PAWNO SA:MP" />
       <img src="https://img.shields.io/badge/Lua-Scripting-18181B?style=for-the-badge&logo=lua&logoColor=FAFAFA" alt="Lua" />
@@ -119,7 +119,7 @@
 
 ### `04` — Let's Connect
 
-Terbuka untuk diskusi proyek web, pengembangan plugin server Minecraft, maupun *scripting* GTA SA:MP.
+Bebas ngobrol soal ide proyek apa pun—web, bot/plugin, server game, *scripting*, atau eksperimen kode lainnya.
 
 <br/>
 
