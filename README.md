@@ -48,9 +48,9 @@
       </table>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/736x/75/f7/9d/75f79d0e99eb580a151a0ee5db7969e6.jpg" width="100%" alt="Coding GIF" />
+      <img src="https://i.pinimg.com/736x/36/98/ce/3698cecf09b0c9111171644742aa138c.jpg" width="100%" alt="Coding GIF" />
       <br/>
-      <sub><code>// bini gw btw yg phrolova :D </code></sub>
+      <sub><code>// heletine my mine gw jir :D </code></sub>
     </td>
   </tr>
 </table>
