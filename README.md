@@ -16,7 +16,7 @@
   
   <!-- Badge Instagram -->
   <a href="https://instagram.com/beangian_">
-    <img src="https://img.shields.io/badge/Instagram-@username-E4405F?style=for-the-badge&logo=instagram&logoColor=FAFAFA" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-@beangian_-E4405F?style=for-the-badge&logo=instagram&logoColor=FAFAFA" alt="Instagram" />
   </a>
 
   <!-- Badge Mindset / Tech Stack -->
