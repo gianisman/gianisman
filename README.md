@@ -9,12 +9,23 @@
 <br/>
 
 <p align="center">
+  <!-- Badge GitHub -->
   <a href="https://github.com/gianisman">
     <img src="https://img.shields.io/badge/GitHub-@gianisman-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" />
   </a>
+  
+  <!-- Badge Instagram -->
+  <a href="https://instagram.com/usernamekamu">
+    <img src="https://img.shields.io/badge/Instagram-@username-E4405F?style=for-the-badge&logo=instagram&logoColor=FAFAFA" alt="Instagram" />
+  </a>
+
+  <!-- Badge Mindset / Tech Stack -->
   <img src="https://img.shields.io/badge/Mindset-Multi--Stack_%26_Exploratory-18181B?style=for-the-badge&logo=terminal&logoColor=FAFAFA" alt="Mindset" />
+
+  <!-- Viewer Counter -->
   <img src="https://komarev.com/ghpvc/?username=gianisman&color=27272A&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
+
 
 </div>
 
