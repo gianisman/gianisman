@@ -15,7 +15,7 @@
   </a>
   
   <!-- Badge Instagram -->
-  <a href="https://instagram.com/usernamekamu">
+  <a href="https://instagram.com/beangian_">
     <img src="https://img.shields.io/badge/Instagram-@username-E4405F?style=for-the-badge&logo=instagram&logoColor=FAFAFA" alt="Instagram" />
   </a>
 
