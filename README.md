@@ -60,9 +60,9 @@
       </table>
     </td>
     <td width="45%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/736x/36/98/ce/3698cecf09b0c9111171644742aa138c.jpg" width="400" alt="Coding GIF" />
+      <img src="https://i.pinimg.com/736x/c0/ed/b2/c0edb2998f2c89dafcfa33fec0b834cd.jpg" width="400" alt="Coding GIF" />
       <br/>
-      <sub><code>// heletine my mine gw jir :D </code></sub>
+      <sub><code>// heletine kita putus, hai ashley :D </code></sub>
     </td>
   </tr>
 </table>
