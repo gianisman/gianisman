@@ -62,7 +62,7 @@
     <td width="45%" align="center" valign="middle">
       <img src="https://i.pinimg.com/736x/c0/ed/b2/c0edb2998f2c89dafcfa33fec0b834cd.jpg" width="400" alt="Coding GIF" />
       <br/>
-      <sub><code>// heletine kita putus, hai ashley :D </code></sub>
+      <sub><code>// my bini, my kisah. hai ashley :D </code></sub>
     </td>
   </tr>
 </table>
